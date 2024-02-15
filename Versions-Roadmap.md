@@ -1,4 +1,34 @@
-- The current stable LTS version for DeepStream 6.3 and JetPack 5.1.2 GA is **0.2.x**
-- The next stable LTS version for DeepStream 6.4 and JetPack 6.0 is **0.3.x**
-- The next feature version with API compatible with 0.3.x: **0.4.0**
-- The next version with finalized, but incompatible API: **1.0.0**
+# API v0
+
+## Savant  0.2.9
+
+**Status**: frozen
+**DeepStream**: 6.4
+**dGPU**: Volta, Turing, Ampere, Ada
+**Jetson**: JP 5.1.2 GA (Xavier NX, Xavier AGX, Orin Nano, Orin NX, Orin AGX) 
+
+## Savant 0.3.9
+
+**Status**: work in progress
+**Purpose**: new DS, JetPack, and no new features vs 0.2.X
+**DeepStream**: 6.4
+**dGPU**: Volta, Turing, Ampere, Ada
+**Jetson**: JP 6.0 (Orin Nano, Orin NX, Orin AGX)
+
+## Savant 0.4.0
+
+**Status**: tbd
+**Purpose**: extra features and demos
+**DeepStream**: 6.4
+**dGPU**: Volta, Turing, Ampere, Ada
+**Jetson**: JP 6.0 (Orin Nano, Orin NX, Orin AGX)
+
+# API v1
+
+## Savant 1.0.0
+
+**Status**: tbd
+**DeepStream**: 6.4
+**dGPU**: Volta, Turing, Ampere, Ada
+**Jetson**: JP 6.0 (Orin Nano, Orin NX, Orin AGX)
+
