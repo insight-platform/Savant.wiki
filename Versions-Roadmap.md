@@ -3,7 +3,7 @@
 ## Savant  0.2.9
 
 - **Status**: frozen
-- **DeepStream**: 6.4
+- **DeepStream**: 6.3
 - **dGPU**: Volta, Turing, Ampere, Ada
 - **Jetson**: JP 5.1.2 GA (Xavier NX, Xavier AGX, Orin Nano, Orin NX, Orin AGX) 
 
