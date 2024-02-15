@@ -1,0 +1,4 @@
+- The current stable LTS version for DeepStream 6.3 and JetPack 5.1.2 GA is **0.2.x**
+- The next stable LTS version for DeepStream 6.4 and JetPack 6.0 is **0.3.x**
+- The next feature version with API compatible with 0.3.x: **0.4.0**
+- The next version with finalized, but incompatible API: **1.0.0**
