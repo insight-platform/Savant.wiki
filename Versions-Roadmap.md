@@ -17,7 +17,7 @@
 
 ## Savant 0.4.0
 
-- **Status**: tbd
+- **Status**: [started](https://github.com/insight-platform/Savant/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.4.0)
 - **Purpose**: extra features and demos
 - **DeepStream**: 6.4
 - **dGPU**: Volta, Turing, Ampere, Ada
